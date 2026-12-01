@@ -39,14 +39,14 @@ The course will emphasize the methodological and computational aspects of classi
 The teaching format is live and hybrid. A single 4-hour workshop, separated by short breaks into smaller sessions, will cover the outline in real-time, allowing for questions and discussion. The workshop will utilize R notebooks customized for each lesson of the material, and available from the associated GitHub repo. There will be 6 such lessons, organized according to the syllabus, each covering a half hour of teaching content. The teacher will review the material in each of the 6 lessons, explaining the main concepts and demonstrating data analyses in R. Students can execute the code on their own laptop if they wish, and then during instruction the instructor may modify the code; students can follow along and modify the code, or rewrite it, and in real-time see the new results. 
   
   
-  
 ## Learning Outcomes
 
 ### Performance Objectives 
 
-Students will obtain a basic knowledge of time series theory and methodology. They will be able to analyze time series data by exploratory analysis, by model identification and fitting, and by making applications such as forecasting. Students will know how to use R to perform these tasks: not only to apply common time series functions appropriately, but also to write R scripts that capture time series methodology. In addition to learning basic time series topics, including ARMA modeling, students will learn how to use entropy, frequency domain methods, and time series bootstraps.
+Students will obtain a basic knowledge of time series forecasting theory and methodology. They will be able to forecast time series data using projection methods together with common models, such as RegARIMA and VAR. Students will learn how to use R to perform these tasks.
+
  
 ### Content and Instructional Methods
 
-The course will be drawn from the textbook's material, but presentations will be primarily rendered through R Notebooks. The instructional strategy will be to briefly discuss a new topic, and then demonstrate through R code the computational and empirical facets of the topic. Short exercises can then be given, where the teacher asks the students to modify the R code to generate a different result. Through the technology of the virtual format, the instruction can be paused to address student questions.
+The course will be drawn from the textbook *Time Series: A First Course with Bootstrap Starter*, as well as several papers. Presentations will be primarily rendered through R Notebooks. The instructional strategy will be to briefly discuss a new topic, and then demonstrate through R code the computational and empirical facets of the topic. Short exercises can then be given, according to student interest. Through the technology of the live hybrid format, the instruction can be paused to address student questions in real-time.
  
